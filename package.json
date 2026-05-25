@@ -1,0 +1,17 @@
+{
+  "name": "mangopay-qa-playwright",
+  "version": "1.0.0",
+  "description": "Test suite for mangopay",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.12.0",
+    "eslint": "^9.3.0",
+    "typescript": "^5.4.5"
+  }
+}
